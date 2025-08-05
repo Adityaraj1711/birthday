@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emoji Story Challenge - Naxia's Special Day 💕</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/games.css">
+    <link rel="stylesheet" href="../css/emoji-story.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-animation">
+        <div class="floating-hearts"></div>
+        <div class="sparkles"></div>
+    </div>
+    
+    <div class="container">
+        <header class="game-header">
+            <div class="header-content">
+                <button class="back-btn" onclick="goBack()">
+                    <i class="fas fa-arrow-left"></i>
+                    <span>Back to Games</span>
+                </button>
+                <h1 class="game-title">
+                    <span class="title-icon">📖</span>
+                    <span class="title-text">Emoji Story Challenge</span>
+                    <span class="title-icon">💕</span>
+                </h1>
+                <div class="game-subtitle">Decode the cute emoji stories about our journey together!</div>
+            </div>
+        </header>
+
+        <main class="game-content">
+            <section class="instructions-section">
+                <div class="instructions-card">
+                    <div class="instruction-icon">
+                        <i class="fas fa-smile"></i>
+                    </div>
+                    <h3>How to Play</h3>
+                    <p>
+                        My dearest Nazz, I've created special emoji stories that tell the tale of us! 
+                        Each story is made up of emojis that represent our beautiful journey together. 
+                        Read the emoji story and choose the correct meaning from the options below.
+                    </p>
+                    <div class="story-info">
+                        <span id="current-story">1</span> of <span id="total-stories">5</span> stories
+                        <span id="score">0</span> correct answers
+                        <div class="story-progress">
+                            <div class="story-progress-fill" id="story-progress"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="story-section">
+                <div class="story-container">
+                    <div class="story-display">
+                        <div class="story-number">Story <span id="story-number">1</span></div>
+                        <div class="emoji-story" id="emoji-story">
+                            <!-- Emoji story will be displayed here -->
+                        </div>
+                        <div class="story-hint">
+                            <i class="fas fa-lightbulb"></i>
+                            <span id="story-hint">Hint: This story is about how we first connected</span>
+                        </div>
+                    </div>
+                    
+                    <div class="options-container">
+                        <div class="options-title">What does this emoji story mean?</div>
+                        <div class="options-grid" id="options-grid">
+                            <!-- Options will be generated here -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="actions-section">
+                <button class="action-btn check-answer-btn" onclick="checkAnswer()" id="check-btn">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Check Answer</span>
+                </button>
+                <button class="action-btn skip-btn" onclick="skipStory()">
+                    <i class="fas fa-forward"></i>
+                    <span>Skip Story</span>
+                </button>
+            </section>
+        </main>
+    </div>
+
+    <!-- Victory Modal -->
+    <div class="victory-modal" id="victory-modal">
+        <div class="modal-content">
+            <div class="victory-icon">
+                <i class="fas fa-book-open"></i>
+            </div>
+            <h2>Story Master! 📚</h2>
+            <p class="victory-message">
+                You've decoded all our emoji stories, my love! You understand the language of our hearts 
+                perfectly. Every story you solved is another chapter in our beautiful love story.
+            </p>
+            <div class="story-summary">
+                <div class="summary-item">
+                    <span class="summary-emoji">💕</span>
+                    <span class="summary-text">Our First Connection</span>
+                </div>
+                <div class="summary-item">
+                    <span class="summary-emoji">💖</span>
+                    <span class="summary-text">Growing Love</span>
+                </div>
+                <div class="summary-item">
+                    <span class="summary-emoji">💗</span>
+                    <span class="summary-text">Daily Moments</span>
+                </div>
+                <div class="summary-item">
+                    <span class="summary-emoji">💝</span>
+                    <span class="summary-text">Special Memories</span>
+                </div>
+                <div class="summary-item">
+                    <span class="summary-emoji">💓</span>
+                    <span class="summary-text">Future Dreams</span>
+                </div>
+            </div>
+            <div class="love-note">
+                <i class="fas fa-heart"></i>
+                <span>"Every emoji tells a story, and every story is about you."</span>
+                <i class="fas fa-heart"></i>
+            </div>
+            <button class="victory-btn" onclick="completeGameAndContinue()">
+                <span>Claim Your Reward</span>
+                <i class="fas fa-gift"></i>
+            </button>
+        </div>
+    </div>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/games.js"></script>
+    <script src="../js/emoji-story.js"></script>
+</body>
+</html> 

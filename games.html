@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Adventures - Games Hub 💕</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/games.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-animation">
+        <div class="floating-hearts"></div>
+        <div class="sparkles"></div>
+    </div>
+    
+    <div class="container">
+        <header class="games-header">
+            <div class="header-content">
+                <h1 class="games-title">
+                    <span class="title-icon">🎮</span>
+                    <span class="title-text">Your Birthday Adventures</span>
+                    <span class="title-icon">💕</span>
+                </h1>
+                <div class="progress-display">
+                    <div class="progress-text">Progress: <span id="progress-count">0</span>/4 games completed</div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progress-fill"></div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main class="games-content">
+            <section class="games-grid">
+                <div class="game-card" data-game="bingo">
+                    <div class="card-header">
+                        <div class="game-icon">
+                            <i class="fas fa-th"></i>
+                        </div>
+                        <div class="game-status" id="status-bingo">
+                            <i class="fas fa-lock-open"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Birthday Bingo</h3>
+                        <p>Mark off all the adorable things that make you uniquely you, my love!</p>
+                        <div class="game-description">
+                            <span class="difficulty">Easy</span>
+                            <span class="time">~5 minutes</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <button class="play-btn" onclick="playGame('bingo')">
+                            <span>Start Playing</span>
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="game-card" data-game="memory-lane">
+                    <div class="card-header">
+                        <div class="game-icon">
+                            <i class="fas fa-road"></i>
+                        </div>
+                        <div class="game-status" id="status-memory-lane">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Memory Lane</h3>
+                        <p>Walk through our beautiful timeline of love and memories!</p>
+                        <div class="game-description">
+                            <span class="difficulty">Easy</span>
+                            <span class="time">~8 minutes</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <button class="play-btn" onclick="playGame('memory-lane')">
+                            <span>Start Playing</span>
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="game-card" data-game="wordle">
+                    <div class="card-header">
+                        <div class="game-icon">
+                            <i class="fas fa-keyboard"></i>
+                        </div>
+                        <div class="game-status" id="status-wordle">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Wordle</h3>
+                        <p>Guess the special word that means everything to me!</p>
+                        <div class="game-description">
+                            <span class="difficulty">Easy</span>
+                            <span class="time">~5 minutes</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <button class="play-btn" onclick="playGame('wordle')">
+                            <span>Start Playing</span>
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="game-card" data-game="travel-dreams">
+                    <div class="card-header">
+                        <div class="game-icon">
+                            <i class="fas fa-plane"></i>
+                        </div>
+                        <div class="game-status" id="status-travel-dreams">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Travel Dreams</h3>
+                        <p>Explore the magical places we'll visit together someday!</p>
+                        <div class="game-description">
+                            <span class="difficulty">Easy</span>
+                            <span class="time">~6 minutes</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <button class="play-btn" onclick="playGame('travel-dreams')">
+                            <span>Start Playing</span>
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="game-card" data-game="emoji-story">
+                    <div class="card-header">
+                        <div class="game-icon">
+                            <i class="fas fa-smile"></i>
+                        </div>
+                        <div class="game-status" id="status-emoji-story">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Emoji Stories</h3>
+                        <p>Decode the cute emoji stories about our journey together!</p>
+                        <div class="game-description">
+                            <span class="difficulty">Easy</span>
+                            <span class="time">~8 minutes</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <button class="play-btn" onclick="playGame('emoji-story')">
+                            <span>Start Playing</span>
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="motivation-section">
+                <div class="motivation-card">
+                    <div class="motivation-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>A Love Letter in Games</h3>
+                    <p>
+                        My dearest Nazz, each game is a chapter of my heart. As you complete each one,
+                        you'll unlock not just the next challenge, but also special messages and photos
+                        that show how much you mean to me. Take your time, enjoy every moment, and know
+                        that every click, every choice, every smile is felt across the miles between us.
+                    </p>
+                    <div class="special-note">
+                        <i class="fas fa-star"></i>
+                        <span>Complete all games to unlock your special birthday surprise!</span>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <div class="navigation-footer">
+            <button class="nav-btn" onclick="goHome()">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </button>
+            <button class="nav-btn" onclick="checkFinalSurprise()">
+                <i class="fas fa-gift"></i>
+                <span>Birthday Surprise</span>
+            </button>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+    <script src="js/games.js"></script>
+</body>
+</html>

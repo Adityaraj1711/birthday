@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Dreams Reward - My Beautiful Nazz 💕</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/rewards.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-animation">
+        <div class="floating-hearts"></div>
+        <div class="sparkles"></div>
+    </div>
+    
+    <div class="container">
+        <header class="reward-header">
+            <div class="header-content">
+                <h1 class="reward-title">
+                    <span class="title-icon">✈️</span>
+                    <span class="title-text">Travel Dreams Reward</span>
+                    <span class="title-icon">💕</span>
+                </h1>
+                <div class="reward-subtitle">For proving you know our travel bucket list by heart</div>
+            </div>
+        </header>
+
+        <main class="reward-content">
+            <section class="reward-card">
+                <div class="card-decoration">
+                    <div class="decoration-heart heart-1">💖</div>
+                    <div class="decoration-heart heart-2">💕</div>
+                    <div class="decoration-heart heart-3">💗</div>
+                </div>
+                
+                <div class="reward-icon">
+                    <i class="fas fa-plane"></i>
+                </div>
+                
+                <h2 class="reward-heading">Travel Dreams Expert! ✈️</h2>
+                
+                <div class="reward-message">
+                    <p class="message-text">
+                        Nazz, you've just proven that you understand our travel dreams perfectly! 
+                        From the romantic streets of Rome to the magical Northern Lights in Iceland, 
+                        from the stunning sunsets of Santorini to the rich culture of India - you know 
+                        every destination that makes our hearts soar.
+                    </p>
+                    
+                    <p class="message-text">
+                        Every answer you chose shows how deeply you understand our shared dreams. 
+                        You know that Rome holds the promise of romantic walks through ancient streets, 
+                        that Iceland offers us the chance to witness nature's most beautiful light show, 
+                        that Santorini represents our dream honeymoon destination, and that India calls 
+                        to our adventurous spirits with its rich history and culture.
+                    </p>
+                    
+                    <p class="message-text">
+                        These aren't just travel destinations to us - they're chapters in the love story 
+                        we're writing together. Every place represents a dream, a hope, a promise of 
+                        beautiful memories we'll create side by side. You've shown that you understand 
+                        the magic of dreaming together and the beauty of planning our future adventures.
+                    </p>
+                </div>
+                
+                <div class="special-photo">
+                    <div class="photo-placeholder">
+                        <i class="fas fa-plane"></i>
+                        <span>Our Travel Bucket List</span>
+                        <small>Rome, Iceland, Santorini, India - and so many more dreams</small>
+                    </div>
+                </div>
+                
+                <div class="love-quote">
+                    <i class="fas fa-quote-left"></i>
+                    <span>"Every destination is more beautiful when we dream of it together. 
+                    Our travel dreams are the roadmap to our forever adventures."</span>
+                    <i class="fas fa-quote-right"></i>
+                </div>
+                
+                <div class="reward-actions">
+                    <button class="action-btn continue-btn" onclick="continueToNextGame()" id="continue-btn">
+                        <span>Continue Your Adventure</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button class="action-btn home-btn" onclick="goHome()">
+                        <span>Back to Games</span>
+                        <i class="fas fa-home"></i>
+                    </button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div class="celebration-effects">
+        <div class="floating-confetti"></div>
+        <div class="heart-burst"></div>
+    </div>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/rewards.js"></script>
+    <script>
+        // Check if all games are completed and update button text
+        document.addEventListener('DOMContentLoaded', function() {
+            if (gameProgress && gameProgress.getAllCompleted && gameProgress.getAllCompleted()) {
+                const continueBtn = document.getElementById('continue-btn');
+                if (continueBtn) {
+                    continueBtn.innerHTML = '<span>Claim Your Final Reward</span><i class="fas fa-gift"></i>';
+                }
+            }
+        });
+    </script>
+</body>
+</html> 
